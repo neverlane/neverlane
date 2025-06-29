@@ -1,6 +1,6 @@
 # hello everynyan
 
-18 yo typescript developer
+20 yo typescript developer
 
 head of [thedvxchsquad](https://github.com/thedvxchsquad), maintainer of [better samp](https://github.com/better-samp) (dead...?) 
 
