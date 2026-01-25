@@ -18,5 +18,5 @@ telegram: [**@neverlane**](https://neverlane.t.me/)
 
 vk (you can be ignored): [**@neverlane**](https://vk.com/neverlane)
 
-email: [**lane@dvxchsquad.dev**](mailto:lane@dvxchsquad.dev)
+email: [**lane@dvxch.link**](mailto:lane@dvxch.link)
 
