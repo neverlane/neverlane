@@ -1,8 +1,8 @@
 # hello everynyan
 
-20 yo typescript developer
+21 yo typescript developer
 
-head of [thedvxchsquad](https://github.com/thedvxchsquad), maintainer of [better samp](https://github.com/better-samp) (dead...?) 
+head of [thedvxch](https://github.com/thedvxch), maintainer of [better samp](https://github.com/better-samp) (dead...?) 
 
 ## 😼 my awesome projects
 
@@ -15,8 +15,6 @@ head of [thedvxchsquad](https://github.com/thedvxchsquad), maintainer of [better
 ## ✉️ contact with me
 
 telegram: [**@neverlane**](https://neverlane.t.me/)
-
-vk (you can be ignored): [**@neverlane**](https://vk.com/neverlane)
 
 email: [**lane@dvxch.link**](mailto:lane@dvxch.link)
 
