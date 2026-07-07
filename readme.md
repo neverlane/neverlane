@@ -16,5 +16,5 @@ head of [thedvxch](https://github.com/thedvxch), maintainer of [better samp](htt
 
 telegram: [**@neverlane**](https://neverlane.t.me/)
 
-email: [**lane@dvxch.link**](mailto:lane@dvxch.link)
+email: [**lane@dvxch.team**](mailto:lane@dvxch.team)
 
