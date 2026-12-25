@@ -12,6 +12,10 @@ head of [thedvxch](https://github.com/thedvxch), maintainer of [better samp](htt
 4. [`node-snet`](https://github.com/neverlane/node-snet) - port luajit snet for node
 5. [`moon-tabler-icons`](https://github.com/neverlane/moon-tabler-icons) - [tabler-icons](https://github.com/tabler/tabler-icons) for [moonloader](https://blast.hk/moonloader)
 
+## currently...
+
+[![What I am watching](https://card.acyka.dev/test.svg)](https://acyka.cc/@test)
+
 ## ✉️ contact with me
 
 telegram: [**@neverlane**](https://neverlane.t.me/)
